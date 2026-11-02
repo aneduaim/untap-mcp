@@ -55,7 +55,7 @@ curl -sS -X POST https://untap.money/api/agent/v1/check_tfl_journeys \
   -d @journeys.json
 ```
 
-where `journeys.json` holds `{"csv_text":"<the CSV file's text>"}`, or `{"journeys":[...]}` with one object per row (date, start_time, end_time, mode, from_location, to_location, bus_route, fare_pence, is_max_fare, is_incomplete).
+where `journeys.json` holds `{"csv_text":"<the CSV file's text>"}`, or `{"journeys":[...]}` with one object per row (date, start_time, end_time, mode, from_location, to_location, bus_route, fare_pence, is_incomplete).
 
 ## Get the submission instructions
 
