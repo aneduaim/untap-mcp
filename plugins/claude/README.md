@@ -2,7 +2,7 @@
 
 Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you.
 
-This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.3.4.
+This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.0.
 
 ## Use it
 
@@ -20,7 +20,7 @@ The check tools work straight away, without an account. Your assistant asks you 
 
 ## Skills
 
-- **uk-travel-claims**: Checks UK travel compensation and refunds with Untap: Delay Repay for late or cancelled trains, UK261 or EU261 flight delays, cancellations, denied boarding, TfL incomplete journeys, maximum fares.
+- **uk-travel-claims**: Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation.
 - **find-travel-refunds-in-inbox**: Searches an inbox for UK train, flight and TfL refunds the person may be owed, then checks them with Untap. Use for find refunds, money I'm owed, check my emails for compensation, travel refunds.
 
 ## Data

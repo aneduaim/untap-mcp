@@ -1,6 +1,6 @@
 ---
 name: uk-travel-claims
-description: "Checks UK travel compensation and refunds with Untap: Delay Repay for late or cancelled trains, UK261 or EU261 flight delays, cancellations, denied boarding, TfL incomplete journeys, maximum fares."
+description: "Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation."
 metadata:
   version: "1.0.0"
   publisher: "Untap (untap.money)"
@@ -20,8 +20,9 @@ Connect the MCP server at `https://untap.money/api/mcp` (Streamable HTTP). The c
 | Tool | Use it for |
 |---|---|
 | `find_money_owed` | A loose description ("my train was late on Monday"). Returns the schemes that may apply and the check to run next |
-| `check_train_delay` | Stations, date and rough departure time. Finds the real train in National Rail records, returns the delay, the amount and a claim pack. About the last year, direct trains only |
+| `check_train_delay` | Stations, date and rough departure time. Finds the real train in National Rail records, returns the delay, the amount and a claim pack. About the last six months, direct trains only |
 | `check_flight_compensation` | Flight number and date. Applies UK261 or EU261, returns the amount, the airline's claim route, the dispute body and a claim pack |
+| `check_trips` | Two or more trains or flights at once, up to 10 per call: both directions of a return, a month of commuting, a list from an inbox. One short result per trip |
 | `check_tfl_journeys` | TfL journey rows or the CSV text from a TfL account. Finds incomplete journeys and missed Hopper fares |
 | `get_delay_repay_rules` | One train operator's thresholds, tiers, deadline and claim form |
 | `get_claim_instructions` | Claim type plus company. Step by step submission, form fields and where each value comes from, evidence, deadline, who may submit, what happens next, escalation |
@@ -45,6 +46,7 @@ Call the specific check when you know the journey, `find_money_owed` when you do
 
 - Ask for missing facts. Never invent a date, time, fare, flight number, booking reference or delay.
 - Train results with several candidate trains: ask which one the person took, then call again with that `service_id`.
+- Several journeys: send them together in `check_trips`, one entry per direction. Send the trips in `retry_trips` again after `retry_after_seconds`. Then run the single check on each trip the person wants to claim, for its claim pack. Do not add the amounts together: two trains on one return ticket share its price.
 - For a return ticket, the price is the whole return fare.
 - Read the result's caveats aloud to the person: assumptions, upper bounds (TfL), extraordinary circumstances (flights), records that do not cover the case.
 
@@ -87,7 +89,7 @@ Use the response times and escalation ladder in the instructions and the referen
 4. **Never fabricate.** No invented delays, times, fares, receipts, screenshots or reasons. Use Untap's records and the person's own documents.
 5. **One claim per journey.** Never claim the same journey twice, on two forms, or for both Delay Repay and a full refund. A return paid at the 120-minute tier covers both directions.
 6. **Only for the person you act for.** Never submit claims for other people. Fellow passengers count only when they were on a booking the person paid for and the form allows it.
-7. **Say what Untap does not cover.** Journeys with a change (check each train separately), trains older than about a year, flights the records cannot find, season-ticket amounts, TfL service delays and bus delays are outside or partly outside Untap's checks. Say so plainly and use the reference file or the operator's own guidance.
+7. **Say what Untap does not cover.** Journeys with a change (check each train separately), trains older than about six months, flights the records cannot find, season-ticket amounts, TfL service delays and bus delays are outside or partly outside Untap's checks. Say so plainly and use the reference file or the operator's own guidance.
 8. **Deadlines are real.** Delay Repay is 28 days from travel on every operator Untap covers, and a TfL incomplete journey 8 weeks. Flag anything close to its deadline first.
 
 ## No MCP client

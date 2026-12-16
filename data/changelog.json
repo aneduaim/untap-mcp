@@ -4,6 +4,30 @@
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "changes": [
     {
+      "date": "2026-12-16",
+      "datasets": [
+        "flight-compensation-bands"
+      ],
+      "summary": "A flight that leaves from outside the UK and EU is now judged on where it lands as well as whose airline it is. Into the EU on an EU airline it is EU261 in euros, where Untap had shown UK261 in pounds. Between two places outside both, such as Istanbul to Dubai, neither law applies, where Untap had wrongly shown compensation on a UK or EU airline. The bands did not change.",
+      "commit": "52c43fc"
+    },
+    {
+      "date": "2026-12-16",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "A journey with no touch out that was charged less than £5 is no longer shown as a refund of the whole fare. TfL’s maximum fare is well above that, so a low charge is most likely the ordinary fare for the journey.",
+      "commit": "52c43fc"
+    },
+    {
+      "date": "2026-12-14",
+      "datasets": [
+        "airline-claim-routes"
+      ],
+      "summary": "British Airways and SAS now send a refused claim to AviationADR, not CEDR. Both airlines moved scheme for new cases from 1 December 2026, as AviationADR, the Civil Aviation Authority’s scheme page and CEDR’s own list all show. A case opened with CEDR before 1 December stays with CEDR.",
+      "commit": "74dd737"
+    },
+    {
       "date": "2026-10-06",
       "datasets": [
         "airline-claim-routes"

@@ -137,7 +137,7 @@ Never suggest a claims company for Delay Repay: the amounts are small, the form 
 
 ## What Untap does not cover
 
-- Trains older than about a year (records run roughly the last year, and each day appears the next day).
+- Trains older than about six months (records run roughly the last six months, and each day appears the next day).
 - Journeys with a change, as one check. Check each train.
 - Operators outside the table above, and Delay Repay on the Elizabeth line or London Overground (see the TfL reference).
 - Season-ticket amounts, Room Supplement refunds on the Caledonian Sleeper, and c2c's automatic 2 to 14 minute payments.

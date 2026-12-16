@@ -10,7 +10,7 @@ Every package here is a thin wrapper around the same hosted MCP server, plus Unt
 https://untap.money/api/mcp
 ```
 
-Tools live on the server, so they update in every assistant without a new package. Version 1.3.4.
+Tools live on the server, so they update in every assistant without a new package. Version 1.4.0.
 
 ## Install
 
@@ -63,6 +63,7 @@ These files are generated from one source in Untap's main repository. Please ope
 | `find_money_owed` | Find money you may be owed | No |
 | `check_train_delay` | Check a delayed train for Delay Repay | No |
 | `check_flight_compensation` | Check a flight for UK261 or EU261 compensation | No |
+| `check_trips` | Check several trains and flights at once | No |
 | `check_tfl_journeys` | Check TfL journeys for overcharges | No |
 | `get_delay_repay_rules` | Delay Repay rules for a train operator | No |
 | `get_claim_instructions` | How to submit a train, flight or TfL claim | No |
@@ -81,11 +82,11 @@ These files are generated from one source in Untap's main repository. Please ope
 | `list_savings` | List the person’s refund opportunities | Yes |
 | `delete_my_data` | Delete all my Untap data | Yes |
 
-This table was generated from the server's source for version 1.3.4. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 7 of 20 tools work without signing in.
+This table was generated from the server's source for version 1.4.0. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
 
 ## Skills
 
-- **uk-travel-claims**: Checks UK travel compensation and refunds with Untap: Delay Repay for late or cancelled trains, UK261 or EU261 flight delays, cancellations, denied boarding, TfL incomplete journeys, maximum fares.
+- **uk-travel-claims**: Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation.
 - **find-travel-refunds-in-inbox**: Searches an inbox for UK train, flight and TfL refunds the person may be owed, then checks them with Untap. Use for find refunds, money I'm owed, check my emails for compensation, travel refunds.
 
 The same skills can be downloaded on their own at [untap.money/skills](https://untap.money/skills).

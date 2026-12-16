@@ -45,6 +45,16 @@ curl -sS -X POST https://untap.money/api/agent/v1/check_flight_compensation \
 
 Leave out `what_happened` and `arrival_delay_minutes` when the person does not know; Untap looks the flight up.
 
+## Check several trips at once
+
+```bash
+curl -sS -X POST https://untap.money/api/agent/v1/check_trips \
+  -H 'Content-Type: application/json' \
+  -d '{"trips":[{"kind":"train","from":"Brighton","to":"London Victoria","date":"2026-09-28","departure_time":"08:05","price_paid":"£27.40"},{"kind":"flight","flight_number":"BA2551","date":"2026-08-14"}]}'
+```
+
+Up to 10 trips per call, each with its own short result. When `retry_trips` is not empty, send those trips again after `retry_after_seconds`.
+
 ## Check TfL journeys
 
 From the CSV downloaded from the person's TfL account:

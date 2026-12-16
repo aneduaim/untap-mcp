@@ -2,16 +2,16 @@
   "name": "Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes",
   "description": "Every rule Untap applies to UK train delay, flight delay and Transport for London refund claims, one record per rule: Delay Repay thresholds, payout tiers and claim forms for each train operator, where to claim from each airline and its dispute scheme, TfL refund windows and thresholds, and the UK261 and EU261 compensation bands, ombudsmen and time limits. Each record names its sources, the date each was last checked and a version that changes when the rule does.",
   "url": "https://untap.money/open-data/rules",
-  "version": "2026-10-06.18338e10",
+  "version": "2026-12-16.e31ba0ee",
   "date_published": "2026-10-05",
-  "last_changed": "2026-10-06",
+  "last_changed": "2026-12-16",
   "licence": {
     "name": "Creative Commons Attribution 4.0 International",
     "short": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "Untap",
-  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-10-06.18338e10. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
+  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-12-16.e31ba0ee. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
   "publisher": {
     "name": "Untap",
     "url": "https://untap.money",
@@ -1834,7 +1834,7 @@
       "subject": "British Airways",
       "code": "BA",
       "rule_type": "flight_claim_route",
-      "summary": "Claim on the airline’s own form. A refused claim can go to CEDR (Centre for Effective Dispute Resolution).",
+      "summary": "Claim on the airline’s own form. A refused claim can go to AviationADR.",
       "values": {
         "country": "GB",
         "jurisdiction": "UK",
@@ -1842,9 +1842,9 @@
         "claim_url_by_type": {},
         "contact_url": "https://www.britishairways.com/content/information/help-and-contacts/complaints-and-claims",
         "contact_url_verified": true,
-        "adr_scheme": "CEDR",
-        "adr_scheme_url": "https://www.cedr-assist.com/consumer/aviation/overview/",
-        "escalation": "CEDR (cedr-assist.com), whose decision binds the airline if you accept it",
+        "adr_scheme": "AviationADR",
+        "adr_scheme_url": "https://www.aviationadr.org.uk/",
+        "escalation": "AviationADR (aviationadr.org.uk), whose decision binds the airline if you accept it",
         "airline_time_limit": null,
         "response_time": null,
         "form_fields": []
@@ -1867,13 +1867,13 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
       "verification": "archive",
       "last_checked": "2026-10-04",
-      "version": "2818c7543023",
+      "version": "b5518b43f363",
       "page_url": "https://untap.money/open-data/rules#airline-BA"
     },
     {
@@ -1929,7 +1929,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -1989,7 +1989,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2048,7 +2048,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2101,7 +2101,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2149,7 +2149,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2197,7 +2197,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2245,7 +2245,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2353,7 +2353,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2401,7 +2401,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2443,7 +2443,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2493,7 +2493,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2544,7 +2544,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2592,7 +2592,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2640,7 +2640,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2655,7 +2655,7 @@
       "subject": "SAS Scandinavian Airlines",
       "code": "SK",
       "rule_type": "flight_claim_route",
-      "summary": "Claim on the airline’s own form. A refused claim can go to CEDR (Centre for Effective Dispute Resolution).",
+      "summary": "Claim on the airline’s own form. A refused claim can go to AviationADR.",
       "values": {
         "country": "SE",
         "jurisdiction": "EU",
@@ -2663,9 +2663,9 @@
         "claim_url_by_type": {},
         "contact_url": "https://www.flysas.com/gb-en/customer-service/contact/forms/",
         "contact_url_verified": true,
-        "adr_scheme": "CEDR",
-        "adr_scheme_url": "https://www.cedr-assist.com/consumer/aviation/overview/",
-        "escalation": "CEDR (cedr-assist.com) if it covers your route, or the national enforcement body in the country you flew from (the European Commission lists them at https://transport.ec.europa.eu/transport-themes/passenger-rights/air_en)",
+        "adr_scheme": "AviationADR",
+        "adr_scheme_url": "https://www.aviationadr.org.uk/",
+        "escalation": "AviationADR (aviationadr.org.uk) if it covers your route, or the national enforcement body in the country you flew from (the European Commission lists them at https://transport.ec.europa.eu/transport-themes/passenger-rights/air_en)",
         "airline_time_limit": null,
         "response_time": null,
         "form_fields": [
@@ -2694,13 +2694,13 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
       "verification": "archive",
       "last_checked": "2026-10-04",
-      "version": "95af2100374f",
+      "version": "21bcde84206e",
       "page_url": "https://untap.money/open-data/rules#airline-SK"
     },
     {
@@ -2856,7 +2856,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2898,7 +2898,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2940,7 +2940,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -2988,7 +2988,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3039,7 +3039,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3090,7 +3090,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3143,7 +3143,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3200,7 +3200,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3248,7 +3248,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3296,7 +3296,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3344,7 +3344,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3397,7 +3397,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3445,7 +3445,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3487,7 +3487,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
@@ -3535,7 +3535,7 @@
           "name": "Civil Aviation Authority: which airlines and airports are covered by ADR schemes",
           "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/",
           "via": "live",
-          "checked": "2026-11-02"
+          "checked": "2026-12-14"
         }
       ],
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
