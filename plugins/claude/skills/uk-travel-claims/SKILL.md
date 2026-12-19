@@ -96,10 +96,10 @@ Use the response times and escalation ladder in the instructions and the referen
 
 Every tool is mirrored over HTTPS. Send the same JSON arguments as the MCP tool. The OpenAPI description is at `https://untap.money/openapi.json`.
 
-```bash
-curl -sS -X POST https://untap.money/api/agent/v1/check_train_delay \
-  -H 'Content-Type: application/json' \
-  -d '{"from":"Brighton","to":"London Victoria","date":"2026-09-28","departure_time":"08:05","ticket_type":"Anytime Return","price_paid":"£52.80"}'
+For example, send this as a JSON POST to `https://untap.money/api/agent/v1/check_train_delay`:
+
+```json
+{"from":"Brighton","to":"London Victoria","date":"2026-09-28","departure_time":"08:05","ticket_type":"Anytime Return","price_paid":"£52.80"}
 ```
 
 More examples, including flights, TfL and the instructions tool: [references/rest-api.md](references/rest-api.md).
@@ -112,4 +112,4 @@ Load only what the case needs.
 - [references/flights.md](references/flights.md): UK261 versus EU261, bands, notice rules, extraordinary circumstances, dispute bodies, claims firms.
 - [references/tfl.md](references/tfl.md): incomplete journeys, maximum fares, Hopper, capping, journey history, London TravelWatch.
 - [references/email-signals.md](references/email-signals.md): which emails signal a claim and how to search an inbox for them.
-- [references/rest-api.md](references/rest-api.md): HTTP fallback with curl examples.
+- [references/rest-api.md](references/rest-api.md): HTTP fallback with example requests.

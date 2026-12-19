@@ -2,11 +2,11 @@
 
 Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you.
 
-This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.0.
+This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.1.
 
 ## Use it
 
-On claude.ai or in Cowork, add the plugin, then connect Untap from the plugin's **Connectors** tab. In Claude Code, run `/plugin marketplace add aneduaim/untap-mcp` and `/plugin install untap@untap`.
+On claude.ai or in Cowork, add the plugin, then connect Untap from the plugin's **Connectors** tab.
 
 Then ask about a journey that went wrong. For example:
 
