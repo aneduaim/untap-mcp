@@ -2,16 +2,16 @@
   "name": "Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes",
   "description": "Every rule Untap applies to UK train delay, flight delay and Transport for London refund claims, one record per rule: Delay Repay thresholds, payout tiers and claim forms for each train operator, where to claim from each airline and its dispute scheme, TfL refund windows and thresholds, and the UK261 and EU261 compensation bands, ombudsmen and time limits. Each record names its sources, the date each was last checked and a version that changes when the rule does.",
   "url": "https://untap.money/open-data/rules",
-  "version": "2026-12-16.e31ba0ee",
+  "version": "2026-12-22.b560bfb9",
   "date_published": "2026-10-05",
-  "last_changed": "2026-12-16",
+  "last_changed": "2026-12-22",
   "licence": {
     "name": "Creative Commons Attribution 4.0 International",
     "short": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "Untap",
-  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-12-16.e31ba0ee. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
+  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-12-22.b560bfb9. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
   "publisher": {
     "name": "Untap",
     "url": "https://untap.money",
@@ -44,11 +44,11 @@
       }
     }
   },
-  "record_count": 90,
+  "record_count": 92,
   "counts_by_category": {
     "rail_operator": 23,
     "airline": 34,
-    "tfl": 17,
+    "tfl": 19,
     "scheme": 16
   },
   "notes": [
@@ -120,7 +120,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://avantiwestcoast.co.uk/help-and-support/delay-repay",
+      "claim_url": "https://delayrepay.avantiwestcoast.co.uk/",
       "sources": [
         {
           "name": "Avanti West Coast: Delay Repay rules",
@@ -138,7 +138,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/avanti-west-coast",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "b98d3bbd40cc",
+      "version": "043b7fd7fd88",
       "page_url": "https://untap.money/open-data/rules#rail_operator-VT"
     },
     {
@@ -277,7 +277,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://chilternrailways.delayrepaycompensation.com/",
+      "claim_url": "https://delayrepay.chilternrailways.co.uk/",
       "sources": [
         {
           "name": "Chiltern Railways: Delay Repay rules",
@@ -295,7 +295,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/chiltern-railways",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "d7b7e9fc7d2e",
+      "version": "9bd939c126f3",
       "page_url": "https://untap.money/open-data/rules#rail_operator-CH"
     },
     {
@@ -359,7 +359,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://www.eastmidlandsrailway.co.uk/delay-repay",
+      "claim_url": "https://delayrepay.eastmidlandsrailway.co.uk/",
       "sources": [
         {
           "name": "East Midlands Railway: Delay Repay rules",
@@ -377,7 +377,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/east-midlands-railway",
       "verification": "archive",
       "last_checked": "2026-09-30",
-      "version": "74d0c60c2a20",
+      "version": "574db521f38b",
       "page_url": "https://untap.money/open-data/rules#rail_operator-EM"
     },
     {
@@ -443,7 +443,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://www.gatwickexpress.com/help-and-support/delay-repay-compensation",
+      "claim_url": "https://delayrepay.gatwickexpress.com/",
       "sources": [
         {
           "name": "Gatwick Express: Delay Repay rules",
@@ -461,7 +461,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/gatwick-express",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "8d277c0a4465",
+      "version": "960e37038e19",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GX"
     },
     {
@@ -528,7 +528,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://www.greatnorthernrail.com/help-and-support/delay-repay-compensation",
+      "claim_url": "https://delayrepay.greatnorthernrail.com/",
       "sources": [
         {
           "name": "Great Northern: Delay Repay rules",
@@ -546,7 +546,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/great-northern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "2c7b488e8135",
+      "version": "84612a2d9112",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GN"
     },
     {
@@ -611,7 +611,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://gwr.com/help-and-support/refunds-and-compensation/delay-repay",
+      "claim_url": "https://delayrepay.gwr.com/",
       "sources": [
         {
           "name": "Great Western Railway: Delay Repay rules",
@@ -629,7 +629,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/great-western-railway",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "b251386acd66",
+      "version": "66c989c828d7",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GW"
     },
     {
@@ -840,7 +840,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://southwesternrailway.com/contact-and-help/delay-repay",
+      "claim_url": "https://delayrepay.southwesternrailway.com/",
       "sources": [
         {
           "name": "South Western Railway: Delay Repay rules",
@@ -858,7 +858,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/south-western-railway",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "59c595d0d2a9",
+      "version": "5d05fc25dd0c",
       "page_url": "https://untap.money/open-data/rules#rail_operator-SW"
     },
     {
@@ -1009,7 +1009,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://www.southernrailway.com/help-and-support/delay-repay-compensation",
+      "claim_url": "https://delayrepay.southernrailway.com/",
       "sources": [
         {
           "name": "Southern: Delay Repay rules",
@@ -1027,7 +1027,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/southern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "23123f7080af",
+      "version": "dd8baa103177",
       "page_url": "https://untap.money/open-data/rules#rail_operator-SN"
     },
     {
@@ -1094,7 +1094,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://www.thameslinkrailway.com/help-and-support/delay-repay",
+      "claim_url": "https://delayrepay.thameslinkrailway.com/",
       "sources": [
         {
           "name": "Thameslink: Delay Repay rules",
@@ -1112,7 +1112,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/thameslink",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "cc298c8c60f2",
+      "version": "eba2f3025e04",
       "page_url": "https://untap.money/open-data/rules#rail_operator-TL"
     },
     {
@@ -1259,7 +1259,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://tfw.wales/help-and-contact/rail/delay-repay",
+      "claim_url": "https://delayrepay.trc.cymru/",
       "sources": [
         {
           "name": "Transport for Wales: Delay Repay rules",
@@ -1277,7 +1277,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/transport-for-wales",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "d87db410ee4d",
+      "version": "2ae192c6fce0",
       "page_url": "https://untap.money/open-data/rules#rail_operator-AW"
     },
     {
@@ -1470,7 +1470,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://crosscountrytrains.co.uk/help-support/delay-repay",
+      "claim_url": "https://delayrepay.crosscountrytrains.co.uk/",
       "sources": [
         {
           "name": "CrossCountry: Delay Repay rules",
@@ -1488,7 +1488,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/crosscountry",
       "verification": "archive",
       "last_checked": "2026-09-30",
-      "version": "fc835c662f80",
+      "version": "5d3808061c19",
       "page_url": "https://untap.money/open-data/rules#rail_operator-XC"
     },
     {
@@ -1535,7 +1535,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://lner.co.uk/support/delay-repay/",
+      "claim_url": "https://delayrepay.lner.co.uk/",
       "sources": [
         {
           "name": "LNER: Delay Repay rules",
@@ -1553,7 +1553,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/lner",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "bf64eaa01210",
+      "version": "997a4ea29122",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GR"
     },
     {
@@ -1671,7 +1671,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://lumo.co.uk/help/delay-repay",
+      "claim_url": "https://delayrepay.lumo.co.uk/",
       "sources": [
         {
           "name": "Lumo: Delay Repay rules",
@@ -1689,7 +1689,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/lumo",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "389a276b55f1",
+      "version": "e5256e0211e5",
       "page_url": "https://untap.money/open-data/rules#rail_operator-LD"
     },
     {
@@ -3632,6 +3632,60 @@
       "page_url": "https://untap.money/open-data/rules#tfl-incomplete-journey-wait"
     },
     {
+      "id": "tfl/maximum-journey-time",
+      "category": "tfl",
+      "subject": "Incomplete journeys",
+      "code": null,
+      "rule_type": "tfl_refund",
+      "summary": "A pay as you go journey that takes longer than TfL’s maximum journey time is charged two maximum fares. The shortest limit is 70 minutes.",
+      "values": {
+        "value": 70,
+        "unit": "minutes",
+        "stated_on": "https://untap.money/guides/tfl-refunds/maximum-journey-time"
+      },
+      "claim_url": "https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times",
+      "sources": [
+        {
+          "name": "Transport for London",
+          "url": "https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times",
+          "via": "live",
+          "checked": "2026-12-22"
+        }
+      ],
+      "guide_url": "https://untap.money/guides/tfl-refunds",
+      "verification": "live",
+      "last_checked": "2026-12-22",
+      "version": "fffdb989bbd6",
+      "page_url": "https://untap.money/open-data/rules#tfl-maximum-journey-time"
+    },
+    {
+      "id": "tfl/maximum-journey-time-refund",
+      "category": "tfl",
+      "subject": "Incomplete journeys",
+      "code": null,
+      "rule_type": "tfl_refund",
+      "summary": "Where the time limit was passed for a reason outside the person’s control, such as a severe delay, TfL normally refunds it automatically up to three times a month.",
+      "values": {
+        "value": 3,
+        "unit": "times a month",
+        "stated_on": "https://untap.money/guides/tfl-refunds/maximum-journey-time"
+      },
+      "claim_url": "https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times",
+      "sources": [
+        {
+          "name": "Transport for London",
+          "url": "https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times",
+          "via": "live",
+          "checked": "2026-12-22"
+        }
+      ],
+      "guide_url": "https://untap.money/guides/tfl-refunds",
+      "verification": "live",
+      "last_checked": "2026-12-22",
+      "version": "b788131ea017",
+      "page_url": "https://untap.money/open-data/rules#tfl-maximum-journey-time-refund"
+    },
+    {
       "id": "tfl/card-clash",
       "category": "tfl",
       "subject": "Incomplete journeys",
@@ -3817,12 +3871,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "a1302e0491f1",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-tube-dlr"
     },
@@ -3844,12 +3898,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "3c972456eed7",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-overground-elizabeth"
     },
@@ -3871,12 +3925,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "8a6ba6bdefbd",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-bus-tram"
     },
@@ -3898,12 +3952,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "bbe38142fcb7",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-amount"
     },
@@ -3925,12 +3979,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "0cc8f85e68d1",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-window"
     },
@@ -3940,7 +3994,7 @@
       "subject": "Service delays",
       "code": null,
       "rule_type": "tfl_refund",
-      "summary": "No refund when the delay was outside TfL’s control: strikes, security alerts, bad weather, engineering works and customer incidents.",
+      "summary": "No refund when the delay was outside TfL’s control: strikes, security alerts, extreme weather, planned service changes, engineering works and customer incidents.",
       "values": {
         "value": null,
         "unit": null,
@@ -3952,12 +4006,12 @@
           "name": "Transport for London",
           "url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
           "via": "live",
-          "checked": "2026-10-05"
+          "checked": "2026-12-22"
         }
       ],
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
-      "last_checked": "2026-10-05",
+      "last_checked": "2026-12-22",
       "version": "bbe38142fcb7",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-exclusions"
     },

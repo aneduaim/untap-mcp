@@ -15,6 +15,7 @@ Read this when a Transport for London charge looks too high: a maximum fare, a j
 - Getting the journey history
 - Claiming
 - Refusals and London TravelWatch
+- A card refused at the gate
 - What Untap does not cover
 - Sources
 
@@ -24,7 +25,8 @@ Read this when a Transport for London charge looks too high: a maximum fare, a j
 |---|---|---|---|
 | Incomplete journey (missed tap, two cards, same station, over the time limit) | Maximum fare charged minus the fare for the journey made | 8 weeks from the journey. Wait 48 hours first | Yes |
 | Missed Hopper fare | The second bus or tram fare | Untap treats it as 8 weeks | Yes |
-| Service delay (Tube, DLR, London Overground, Elizabeth line) | One single fare for the delayed journey | 28 days | No |
+| Service delay on London Overground or the Elizabeth line | One single fare, from 30 minutes late | 28 days | Yes, with `check_train_delay` |
+| Service delay on the Tube or DLR | One single fare, from 15 minutes late | 28 days | No |
 | Unused pay as you go credit or unused ticket | The balance | No fixed deadline | No |
 | Penalty fare after a failed revenue inspection | Not a refund; appeal it | 21 days to appeal | No |
 
@@ -37,7 +39,8 @@ TfL lists four causes: not touching in or out on a yellow reader, using two diff
 - The journey history shows "Unknown" at one end, or a warning icon.
 - Without the real destination, Untap's figure is an upper limit equal to the whole charge. With `intended_destination` on the row, it estimates the refund from the usual fare to that station. Tell the person which one they are looking at.
 - TfL processes most of these automatically. Wait at least 48 hours after the journey before claiming.
-- There is no TfL rule limiting a person to three refunds a month. That idea comes from a different rule about journeys over the time limit.
+- The online form may take only three of these claims in a calendar month. TfL's staff guidance from May 2022 says so; its website does not. After three, the person calls 0343 222 1234.
+- Going over the maximum journey time charges two maximum fares. When a severe delay was the reason, TfL normally refunds it by itself, up to three times a month.
 
 ## Two cards on one journey (card clash)
 
@@ -45,7 +48,7 @@ When a reader picks a different card or phone wallet at each end, each card show
 
 ## Same station in and out
 
-From Untap's guide: under 2 minutes inside, a maximum fare is charged but refunded automatically if the person re-enters any station within 45 minutes. Between 2 and 30 minutes, the minimum fare from that station. Over 30 minutes, TfL assumes two journeys and charges two maximum fares.
+From TfL's page on paying the right fare: under 2 minutes inside, a maximum fare is charged, and refunded automatically if the person re-enters any station within 45 minutes and did not take a bus or tram first. Between 2 and 30 minutes, the minimum fare from that station. Over 30 minutes, TfL assumes two journeys and charges two maximum fares.
 
 ## Hopper fares
 
@@ -69,7 +72,9 @@ A service delay refund is one single fare for the delayed journey:
 - from 30 minutes late on London Overground and the Elizabeth line,
 - never for buses or trams.
 
-Claim within 28 days on TfL's service delay form. There is no refund when the delay was outside TfL's control: strikes, security alerts, bad weather, engineering works and customer incidents. Travelcard holders get a pro-rated amount. Untap does not check service delays: say so and point to the form.
+Exactly 15 or 30 minutes counts. Wait 48 hours, then claim within 28 days in the TfL account: https://tfl.gov.uk/how-to-pay/refunds/apply-for-service-delay-refund. The card or Oyster has to be added to that account. With a paper or QR code ticket or a National Rail smartcard, the person emails customerservices@tfl.gov.uk instead, with a picture of the ticket, their contact details and the journey. There is no refund when the delay was outside TfL's control: strikes, security alerts, extreme weather, planned service changes, engineering works and customer incidents. Travelcard holders get a pro-rated amount.
+
+`check_train_delay` looks up London Overground trains and most Elizabeth line trains outside central London, and says what TfL owes. Untap does not check delays on the Tube or the DLR: say so and point to the form.
 
 ## Getting the journey history
 
@@ -93,6 +98,19 @@ Contactless claims happen inside the person's own TfL account. Signing in stays 
 1. TfL's appeal route for a refused incomplete journey or service delay refund is its customer services line, 0343 222 1234.
 2. **London TravelWatch** (free, https://www.londontravelwatch.org.uk/appealing-your-complaint/) takes appeals once TfL has dealt with the complaint and the person is unhappy with the outcome. It covers most TfL services, but not London Overground or the Elizabeth line, which go to the Rail Ombudsman. Its recommendations do not bind TfL, and it cannot overturn a penalty fare.
 
+## A card refused at the gate
+
+The number shown says who has to fix it. The meanings are from TfL's staff guide of September 2022, the newest copy published.
+
+- **74:** TfL has not approved the bank card: an unpaid fare, a failed inspection or unusual travel. Pay in the TfL account or on 0343 222 1234.
+- **80:** the person's bank refused the payment. Contact the bank.
+- **40, 67, 69, 79:** the card is not accepted. Contact the card issuer. **95** is listed under both this and 74.
+- **71:** two cards at once. **42:** the card was touched at this station in the last 30 minutes. **99:** the read timed out. Touch one card again.
+- **24, 35, 36:** an Oyster card needs topping up. **30:** the Oyster card is disabled. Call TfL.
+- **25:** no tap in recorded. **62, 64, 65:** over the maximum journey time. Both can mean a maximum fare to claim back.
+
+A card can take up to 30 minutes to work after it is cleared. Every code: https://untap.money/guides/tfl-refunds/gate-error-codes
+
 ## What Untap does not cover
 
 - Service delays, bus delays and unused credit.
@@ -107,5 +125,6 @@ Contactless claims happen inside the person's own TfL account. Signing in stays 
 - TfL, refunds: https://tfl.gov.uk/fares/refunds/
 - TfL, incomplete journey refunds: https://tfl.gov.uk/fares/refunds/apply-for-incomplete-journey-refund
 - TfL, service delay refunds: https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund
+- TfL staff guide appendices, gate codes, pages 23 and 24: https://foi.tfl.gov.uk/FOI-2034-2223/Appendices.pdf
 - TfL, capping: https://tfl.gov.uk/fares/find-fares/capping
 - London TravelWatch, appeals: https://www.londontravelwatch.org.uk/appealing-your-complaint/

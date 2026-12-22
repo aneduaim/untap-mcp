@@ -2,7 +2,7 @@
 name: find-travel-refunds-in-inbox
 description: "Searches an inbox for UK train, flight and TfL refunds the person may be owed, then checks them with Untap. Use for find refunds, money I'm owed, check my emails for compensation, travel refunds."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   publisher: "Untap (untap.money)"
   source: "https://untap.money/skills"
 ---
@@ -12,6 +12,8 @@ metadata:
 Use this skill when you can read the person's email and they ask you to find money they are owed ("find my refunds", "am I owed anything", "check my emails for compensation"), or during a periodic sweep they have asked for. It finds candidate train, flight and TfL claims and hands them to Untap (https://untap.money), which checks them against real records.
 
 Searching is read-only. Submitting anything follows the `uk-travel-claims` skill and needs the person's say-so.
+
+Untap gives general information about refund and compensation rules. It is not legal advice.
 
 ## Steps
 

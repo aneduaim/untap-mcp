@@ -1,8 +1,8 @@
 # Untap for AI assistants
 
-Check whether you are owed money for a delayed train, a disrupted flight, a TfL overcharge or a UK parking ticket, and get the operator's own claim link.
+Find out what you are owed for a UK train delay, flight delay, cancelled flight or TfL overcharge, or how to appeal a parking ticket. Gives the refund amount, deadline and official claim link.
 
-Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you.
+Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you. It gives general information, not legal advice.
 
 Every package here is a thin wrapper around the same hosted MCP server, plus Untap's skills:
 
@@ -10,7 +10,7 @@ Every package here is a thin wrapper around the same hosted MCP server, plus Unt
 https://untap.money/api/mcp
 ```
 
-Tools live on the server, so they update in every assistant without a new package. Version 1.4.2.
+Tools live on the server, so they update in every assistant without a new package. Version 1.4.3.
 
 ## Install
 
@@ -82,7 +82,7 @@ These files are generated from one source in Untap's main repository. Please ope
 | `list_savings` | List the person’s refund opportunities | Yes |
 | `delete_my_data` | Delete all my Untap data | Yes |
 
-This table was generated from the server's source for version 1.4.2. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
+This table was generated from the server's source for version 1.4.3. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
 
 ## Skills
 
@@ -100,6 +100,10 @@ When your assistant calls an Untap tool, Untap receives the inputs the assistant
 - Revoke an assistant at [untap.money/settings/connections](https://untap.money/settings/connections). Delete your data at [untap.money/data](https://untap.money/data) or with the two-step delete tool.
 
 Full details: [privacy policy](https://untap.money/privacy).
+
+## Not legal advice
+
+Untap gives general information about refund, compensation and parking appeal rules. It is not legal advice.
 
 ## Licence
 

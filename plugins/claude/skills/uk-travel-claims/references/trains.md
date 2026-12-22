@@ -30,28 +30,28 @@ Untap's table, from the same code that runs the checks (operators' own pages, ch
 
 | Operator | Pays from | 120 min return tier | Automatic scheme | Claim form |
 |---|---|---|---|---|
-| Avanti West Coast | 15 min | Yes | Detected, you confirm | https://avantiwestcoast.co.uk/help-and-support/delay-repay |
+| Avanti West Coast | 15 min | Yes | Detected, you confirm | https://delayrepay.avantiwestcoast.co.uk/ |
 | c2c | 15 min | Yes | Paid automatically | https://c2c-online.co.uk/help-feedback/delay-repay/ |
 | Caledonian Sleeper | 30 min | Yes | Detected, you confirm | https://sleeper.scot/delay-repay-form/ |
-| Chiltern Railways | 15 min | Yes | Check when you claim | https://chilternrailways.delayrepaycompensation.com/ |
-| CrossCountry | 30 min | Yes | Manual claim only | https://crosscountrytrains.co.uk/help-support/delay-repay |
-| East Midlands Railway | 15 min | Yes | Manual claim only | https://www.eastmidlandsrailway.co.uk/delay-repay |
-| Gatwick Express | 15 min | Yes | Detected, you confirm | https://www.gatwickexpress.com/help-and-support/delay-repay-compensation |
-| Great Northern | 15 min | Yes | Detected, you confirm | https://www.greatnorthernrail.com/help-and-support/delay-repay-compensation |
-| Great Western Railway | 15 min | Yes | Detected, you confirm | https://gwr.com/help-and-support/refunds-and-compensation/delay-repay |
+| Chiltern Railways | 15 min | Yes | Check when you claim | https://delayrepay.chilternrailways.co.uk/ |
+| CrossCountry | 30 min | Yes | Manual claim only | https://delayrepay.crosscountrytrains.co.uk/ |
+| East Midlands Railway | 15 min | Yes | Manual claim only | https://delayrepay.eastmidlandsrailway.co.uk/ |
+| Gatwick Express | 15 min | Yes | Detected, you confirm | https://delayrepay.gatwickexpress.com/ |
+| Great Northern | 15 min | Yes | Detected, you confirm | https://delayrepay.greatnorthernrail.com/ |
+| Great Western Railway | 15 min | Yes | Detected, you confirm | https://delayrepay.gwr.com/ |
 | Greater Anglia | 15 min | Yes | Manual claim only | https://greateranglia.co.uk/about-us/our-performance/delay-repay |
 | Hull Trains | 30 min | No | Manual claim only | https://delayrepay.hulltrains.co.uk/ |
-| LNER | 30 min | Yes | Detected, you confirm | https://lner.co.uk/support/delay-repay/ |
+| LNER | 30 min | Yes | Detected, you confirm | https://delayrepay.lner.co.uk/ |
 | London Northwestern Railway | 15 min | Yes (unverified) | Detected, you confirm | https://londonnorthwesternrailway.co.uk/about-us/delay-repay |
-| Lumo | 30 min | No | Detected, you confirm | https://lumo.co.uk/help/delay-repay |
+| Lumo | 30 min | No | Detected, you confirm | https://delayrepay.lumo.co.uk/ |
 | Northern Trains | 15 min | Yes | Detected, you confirm | https://delayrepay.northernrailway.co.uk/ |
 | ScotRail | 30 min | Yes | Manual claim only | https://scotrail.co.uk/plan-your-journey/our-delay-repay-guarantee |
-| South Western Railway | 15 min | Yes | Detected, you confirm | https://southwesternrailway.com/contact-and-help/delay-repay |
+| South Western Railway | 15 min | Yes | Detected, you confirm | https://delayrepay.southwesternrailway.com/ |
 | Southeastern | 15 min | Yes | Detected, you confirm | https://delayrepay.southeasternrailway.co.uk/ |
-| Southern | 15 min | Yes | Detected, you confirm | https://www.southernrailway.com/help-and-support/delay-repay-compensation |
-| Thameslink | 15 min | Yes | Detected, you confirm | https://www.thameslinkrailway.com/help-and-support/delay-repay |
+| Southern | 15 min | Yes | Detected, you confirm | https://delayrepay.southernrailway.com/ |
+| Thameslink | 15 min | Yes | Detected, you confirm | https://delayrepay.thameslinkrailway.com/ |
 | TransPennine Express | 15 min | Yes | Detected, you confirm | https://delayrepay.tpexpress.co.uk/ |
-| Transport for Wales | 15 min | Yes | Detected, you confirm | https://tfw.wales/help-and-contact/rail/delay-repay |
+| Transport for Wales | 15 min | Yes | Detected, you confirm | https://delayrepay.trc.cymru/ |
 | West Midlands Railway | 15 min | Yes (unverified) | Detected, you confirm | https://westmidlandsrailway.co.uk/about-us/delay-repay |
 
 "Detected, you confirm" means the operator raises a claim for some tickets and emails the person to accept it. Nothing is paid if that email is ignored, so treat it as a claim to finish, not money already on its way. A pre-filled claim and a manual claim for the same journey count as two claims: use one.
@@ -89,8 +89,9 @@ When Untap applies this tier, its claim pack tells the person to say it was a re
 
 - **Cancelled train:** counts as a delay. The amount follows how much later the person arrived on the next available service. Pass `was_cancelled` or let Untap look it up.
 - **Decided not to travel** because the train was delayed or cancelled: the ticket is refundable in full, with no admin fee, from whoever sold it. That is a refund on a separate form, instead of compensation. Never use both forms for one journey.
-- **A journey with a change:** Untap's records hold direct trains only. Check each train separately and claim on the arrival time at the final destination as the operator's form asks. Say plainly that Untap checked the trains one at a time.
-- **Split tickets:** Untap's guidance is that each ticket is claimed separately from the operator named on it. Confirm with `get_claim_instructions`.
+- **A journey with a change:** send its trains together, in order, to `check_trips`. `connections` in the result says whether each change could be made. When it was missed, ask which train the person took next, check that one, and compare its arrival with the time they were first due at the last station. That is the delay for the whole journey. Never add up the amounts for the separate trains.
+- **Which company:** claim from the train company that caused the first delay, for the whole journey, whoever sold the ticket.
+- **Split tickets:** one claim for the whole journey, with every ticket attached. Southeastern says separate claims for the same journey are treated as duplicates and declined.
 
 ## The 28 day deadline
 
@@ -119,11 +120,24 @@ Operators pay a pro-rated daily value of a season ticket, using their own publis
 
 Giving a season ticket back is a separate refund process (the price paid, minus the weekly price for each week used, minus an admin fee), through whoever sold it. It is not Delay Repay.
 
+## Trains that are not on Delay Repay
+
+`check_train_delay` and `get_delay_repay_rules` cover these too, on each company's own table. Never quote Delay Repay rates for them. All of them close after 28 days.
+
+| Company | Pays | Where to claim |
+|---|---|---|
+| Elizabeth line, London Overground | One single fare from 30 minutes | TfL account (see the TfL reference) |
+| Heathrow Express | 25% from 30 minutes, 50% from 60 | https://www.heathrowexpress.com/contact-us |
+| Grand Central | 50% from 60 minutes, 75% from 120, 100% from 180 | https://compensation.grandcentralrail.com/user/login |
+
+A cancelled train on these is paid by how late the person arrived, not as a cancellation. National Rail's records leave out the Elizabeth line at Paddington, Liverpool Street and most stations between them.
+
 ## Evidence and the form
 
 A claim usually needs: the date, the departure and arrival stations, the scheduled train, the booking reference or a photo of the ticket, the ticket type and price, and how to be paid. Untap's `claim_pack.fields` gives each value and where to find any it does not know.
 
-- A booking confirmation email or app receipt is usually enough proof of purchase. A line on a bank statement helps when the ticket is lost.
+- Attach an image of the ticket itself. An e-ticket can be opened again in the app or email after travel.
+- **Ticket lost:** South Western and Great Western take a receipt that shows the ticket number. Thameslink and Southern take the ticket receipt, or a screenshot of the booking with ticket type, date and cost. Transport for Wales takes the booking confirmation email for tickets bought online. Southeastern takes no receipt or email, because its system reads the number on the ticket. Others: send the best receipt before the deadline and appeal a refusal. Details: https://untap.money/guides/train-delay-repay/no-ticket
 - Advance tickets are covered. Delay Repay is not an ordinary refund.
 - Operators can see their own running data. Do not attach made-up screenshots or timings.
 
@@ -138,8 +152,8 @@ Never suggest a claims company for Delay Repay: the amounts are small, the form 
 ## What Untap does not cover
 
 - Trains older than about six months (records run roughly the last six months, and each day appears the next day).
-- Journeys with a change, as one check. Check each train.
-- Operators outside the table above, and Delay Repay on the Elizabeth line or London Overground (see the TfL reference).
+- Journeys with a change, in `check_train_delay`. Send the trains together to `check_trips`.
+- Merseyrail and Eurostar amounts. Send the person to the company's own form.
 - Season-ticket amounts, Room Supplement refunds on the Caledonian Sleeper, and c2c's automatic 2 to 14 minute payments.
 
 ## Sources

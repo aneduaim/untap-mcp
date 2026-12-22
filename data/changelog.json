@@ -4,6 +4,46 @@
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "changes": [
     {
+      "date": "2026-12-22",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "Added TfL’s maximum journey time: going over it is charged as two maximum fares, and TfL normally refunds up to three a month by itself when a severe delay was the reason. The list of delays TfL does not pay for now names planned service changes and extreme weather, as TfL’s page does.",
+      "commit": "344c492"
+    },
+    {
+      "date": "2026-12-22",
+      "datasets": [
+        "flight-compensation-bands"
+      ],
+      "summary": "A cancelled flight whose replacement landed less than two hours after the original was due is no longer shown as half compensation when the notice given is not known. That is close enough for the airline to owe nothing at any length of notice, as long as the replacement did not leave more than an hour early. The bands did not change.",
+      "commit": "86c247a"
+    },
+    {
+      "date": "2026-12-22",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "An incomplete journey from a station Untap does not know now shows a refund of up to the whole charge, where Untap had worked it out from an assumed £3.00 fare. The review time is now two weeks, as TfL’s own page says.",
+      "commit": "86c247a"
+    },
+    {
+      "date": "2026-12-22",
+      "datasets": [
+        "airline-claim-routes"
+      ],
+      "summary": "Four airline claim links, Ryanair, Virgin Atlantic, Loganair and Pegasus, opened a page that no longer exists. Every airline link is now the address read from the airline’s own site.",
+      "commit": "82581a7"
+    },
+    {
+      "date": "2026-12-22",
+      "datasets": [
+        "delay-repay-operators"
+      ],
+      "summary": "Thirteen claim links now open the train company’s claim system itself, where they had opened a help page or an old address: Avanti West Coast, Chiltern Railways, CrossCountry, East Midlands Railway, Gatwick Express, Great Northern, Great Western Railway, LNER, Lumo, South Western Railway, Southern, Thameslink and Transport for Wales. Each was opened on 22 December 2026. The payout rules did not change.",
+      "commit": "743862f"
+    },
+    {
       "date": "2026-12-16",
       "datasets": [
         "flight-compensation-bands"

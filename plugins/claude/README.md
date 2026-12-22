@@ -1,8 +1,8 @@
 # Untap
 
-Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you.
+Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you. It gives general information, not legal advice.
 
-This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.2.
+This Claude plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.3.
 
 ## Use it
 
@@ -32,6 +32,10 @@ When your assistant calls an Untap tool, Untap receives the inputs the assistant
 - Revoke an assistant at [untap.money/settings/connections](https://untap.money/settings/connections). Delete your data at [untap.money/data](https://untap.money/data) or with the two-step delete tool.
 
 Full details: [privacy policy](https://untap.money/privacy).
+
+## Not legal advice
+
+Untap gives general information about refund, compensation and parking appeal rules. It is not legal advice. Check the operator's, airline's or council's own terms before you rely on an answer.
 
 ## Support
 
