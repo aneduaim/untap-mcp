@@ -2,7 +2,7 @@
 name: uk-travel-claims
 description: "Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation."
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   publisher: "Untap (untap.money)"
   source: "https://untap.money/skills"
 ---
@@ -17,7 +17,7 @@ Untap gives general information about refund and compensation rules. It is not l
 
 ## Untap's tools
 
-Connect the MCP server at `https://untap.money/api/mcp` (Streamable HTTP). The checks need no account.
+The tools come from Untap's MCP server, `https://untap.money/api/mcp` (Streamable HTTP). The checks need no account.
 
 | Tool | Use it for |
 |---|---|

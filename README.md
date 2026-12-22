@@ -10,7 +10,7 @@ Every package here is a thin wrapper around the same hosted MCP server, plus Unt
 https://untap.money/api/mcp
 ```
 
-Tools live on the server, so they update in every assistant without a new package. Version 1.4.4.
+Tools live on the server, so they update in every assistant without a new package. Version 1.4.5.
 
 ## Install
 
@@ -82,7 +82,7 @@ These files are generated from one source in Untap's main repository. Please ope
 | `list_savings` | List the person’s refund opportunities | Yes |
 | `delete_my_data` | Delete all my Untap data | Yes |
 
-This table was generated from the server's source for version 1.4.4. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
+This table was generated from the server's source for version 1.4.5. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
 
 ## Skills
 
@@ -93,11 +93,11 @@ The same skills can be downloaded on their own at [untap.money/skills](https://u
 
 ## Privacy
 
-When your assistant calls an Untap tool, Untap receives the inputs the assistant sends to that tool. It does not receive your conversation or other chats.
+When your assistant calls an Untap tool, Untap gets only what the assistant sends to that tool. It does not get the rest of your conversation.
 
-- Check tools work without signing in. They do not save your booking or result to an account. To verify a journey, Untap sends the stations, airports, flight number and date to National Rail or its flight-data provider. Untap keeps a record of each check for a year so it can test its answers. For a train or flight it holds the journey that was checked; for TfL journeys and emails it holds counts only. It has no name, email address, account or IP address.
-- If you sign in and ask your assistant to save a claim, journey or commute, Untap stores those details in your account until you delete them. A saved commute is checked only when you ask.
-- You can revoke an assistant at any time on the Connections page of your Untap account. Delete your data at [untap.money/data](https://untap.money/data) or with the two-step delete tool.
+- Check tools work without signing in. They do not save your booking or result to an account. To look up a journey, Untap sends the stations, airports, flight number and date to National Rail or to the company that supplies its flight records. Untap keeps a record of each check for a year so it can confirm its answers are right. For a train or flight it holds the journey that was checked; for TfL journeys and emails it holds counts only. It has no name, email address, account or IP address.
+- If you sign in and ask your assistant to save a claim, journey or commute, Untap keeps those details in your account until you remove them. A saved commute is checked only when you ask.
+- You can disconnect an assistant at any time on the Connections page of your Untap account. You can remove your data at [untap.money/data](https://untap.money/data), or ask your assistant to do it and confirm twice.
 
 Full details: [privacy policy](https://untap.money/privacy).
 
@@ -107,4 +107,4 @@ Untap gives general information about refund, compensation and parking appeal ru
 
 ## Licence
 
-The MIT licence covers the files in this repository: the manifests and the skills, which you are welcome to copy and share. It does not cover the Untap service at untap.money, which is used under its [terms](https://untap.money/terms).
+The MIT licence covers the files in this repository, which you may copy and share. It does not cover the Untap service at untap.money, which is used under its [terms](https://untap.money/terms).
