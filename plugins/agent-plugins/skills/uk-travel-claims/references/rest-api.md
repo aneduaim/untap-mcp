@@ -57,7 +57,7 @@ Up to 10 trips per call, each with its own short result. When `retry_trips` is n
 
 ## Check TfL journeys
 
-With the CSV downloaded from the person's TfL account, POST to `https://untap.money/api/agent/v1/check_tfl_journeys` with `{"csv_text":"<the CSV file's text>"}`, or `{"journeys":[...]}` with one object per row (date, start_time, end_time, mode, from_location, to_location, bus_route, fare_pence, is_incomplete).
+With the CSV from the person's TfL account, POST to `https://untap.money/api/agent/v1/check_tfl_journeys` with `{"csv_text":"<the CSV file's text>"}`, or `{"journeys":[...]}` with one object per row (date, start_time, end_time, mode, from_location, to_location, bus_route, fare_pence, is_incomplete).
 
 ## Get the submission instructions
 

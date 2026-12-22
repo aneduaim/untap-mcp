@@ -2,7 +2,7 @@
 
 Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you. It gives general information, not legal advice.
 
-This Agent Plugins plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.3.
+This Agent Plugins plugin connects your assistant to Untap's MCP server at `https://untap.money/api/mcp` and adds skills that tell it when and how to use Untap. Version 1.4.4.
 
 ## Use it
 
@@ -21,7 +21,7 @@ The check tools work straight away, without an account. Your assistant asks you 
 ## Skills
 
 - **uk-travel-claims**: Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation.
-- **find-travel-refunds-in-inbox**: Searches an inbox for UK train, flight and TfL refunds the person may be owed, then checks them with Untap. Use for find refunds, money I'm owed, check my emails for compensation, travel refunds.
+- **find-travel-refunds-in-inbox**: Searches an inbox for UK train, flight and TfL refunds the person may be owed, then checks them with Untap. Use for travel refunds, money I'm owed, check my emails for compensation.
 
 ## Data
 
@@ -29,7 +29,7 @@ When your assistant calls an Untap tool, Untap receives the inputs the assistant
 
 - Check tools work without signing in. They do not save your booking or result to an account. To verify a journey, Untap sends the stations, airports, flight number and date to National Rail or its flight-data provider. Untap keeps a record of each check for a year so it can test its answers. For a train or flight it holds the journey that was checked; for TfL journeys and emails it holds counts only. It has no name, email address, account or IP address.
 - If you sign in and ask your assistant to save a claim, journey or commute, Untap stores those details in your account until you delete them. A saved commute is checked only when you ask.
-- Revoke an assistant at [untap.money/settings/connections](https://untap.money/settings/connections). Delete your data at [untap.money/data](https://untap.money/data) or with the two-step delete tool.
+- You can revoke an assistant at any time on the Connections page of your Untap account. Delete your data at [untap.money/data](https://untap.money/data) or with the two-step delete tool.
 
 Full details: [privacy policy](https://untap.money/privacy).
 
@@ -43,4 +43,4 @@ Documentation: [untap.money/connect/docs](https://untap.money/connect/docs). Que
 
 ## Licence
 
-The MIT licence covers the files in this package: the manifests, the MCP configuration and the skills, which you are welcome to copy and share. It does not cover the Untap service at untap.money, which is used under its [terms](https://untap.money/terms).
+The MIT licence covers the files in this package: the manifests and the skills, which you are welcome to copy and share. It does not cover the Untap service at untap.money, which is used under its [terms](https://untap.money/terms).

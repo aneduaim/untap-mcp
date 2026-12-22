@@ -134,7 +134,7 @@ A cancelled train on these is paid by how late the person arrived, not as a canc
 
 ## Evidence and the form
 
-A claim usually needs: the date, the departure and arrival stations, the scheduled train, the booking reference or a photo of the ticket, the ticket type and price, and how to be paid. Untap's `claim_pack.fields` gives each value and where to find any it does not know.
+A claim usually needs: the date, the departure and arrival stations, the scheduled train, the booking reference or a photo of the ticket, the ticket type and price, and how to be paid. Untap's `claim_pack.fields` gives each value and where to look for any it does not know.
 
 - Attach an image of the ticket itself. An e-ticket can be opened again in the app or email after travel.
 - **Ticket lost:** South Western and Great Western take a receipt that shows the ticket number. Thameslink and Southern take the ticket receipt, or a screenshot of the booking with ticket type, date and cost. Transport for Wales takes the booking confirmation email for tickets bought online. Southeastern takes no receipt or email, because its system reads the number on the ticket. Others: send the best receipt before the deadline and appeal a refusal. Details: https://untap.money/guides/train-delay-repay/no-ticket

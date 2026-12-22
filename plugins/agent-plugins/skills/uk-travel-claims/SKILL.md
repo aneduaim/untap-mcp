@@ -30,7 +30,7 @@ Connect the MCP server at `https://untap.money/api/mcp` (Streamable HTTP). The c
 | `get_claim_instructions` | Claim type plus company. Step by step submission, form fields and where each value comes from, evidence, deadline, who may submit, what happens next, escalation |
 | `scan_for_claims` | Emails (from, subject, date, body_text). Returns candidate claims with prefilled arguments for the check tools |
 
-Account tools need the person to sign in through Untap's own page (never ask for a password or token in chat): `save_claim`, `list_my_claims`, `update_claim_status`, and saved commutes.
+Account tools need the person to sign in through Untap's own page (never ask for a password or sign-in code in chat): `save_claim`, `list_my_claims`, `update_claim_status`, and saved commutes.
 
 If a tool is not in your tool list, use the REST mirror instead (see "No MCP client" below). If neither has it, say so and use the matching reference file here.
 

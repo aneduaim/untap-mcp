@@ -1,7 +1,7 @@
 {
   "name": "untap",
   "displayName": "Untap",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Find out what you are owed for a UK train delay, flight delay, cancelled flight or TfL overcharge, or how to appeal a parking ticket. Gives the refund amount, deadline and official claim link.",
   "author": {
     "name": "Andrey Chekunin",

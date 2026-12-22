@@ -61,7 +61,7 @@ from:lner.co.uk OR from:trainline.com
 subject:"delay repay" OR subject:cancelled
 ```
 
-Through Microsoft Graph, use `$search` on messages with the same clauses, for example `$search="from:trainline.com OR subject:\"delay repay\""`. `from:` matches an address, display name or alias, so a bare domain may not match every sender; fall back to the display name. Graph's `$search` returns up to 1,000 results sorted by date, so drop anything older than the window yourself, or use `received:` with a date.
+Microsoft Graph message search takes the same clauses, for example `from:trainline.com OR subject:"delay repay"`. There, `from:` matches an address, display name or alias, so a bare domain may not match every sender; fall back to the display name. A Graph search returns up to 1,000 results sorted by date, so drop anything older than the window yourself, or use `received:` with a date.
 
 ## How far back to look
 
@@ -138,7 +138,7 @@ Arrival delay is rarely in an email. Let Untap look it up, or ask the person.
 - Two charges for one journey on two different cards or wallets.
 - A refund confirmation (already handled: do not claim again).
 
-**Fields to extract:** journey date, tap-in and tap-out times, start and end stations or bus route, the fare for each row, any maximum fare or incomplete label, and the card's last four digits. The full journey history from the TfL account (CSV) is better than anything in an email: ask the person to download it.
+**Fields to extract:** journey date, tap-in and tap-out times, start and end stations or bus route, the fare for each row, any maximum fare or incomplete label, and the card's last four digits. The full journey history from the TfL account (CSV) is better than anything in an email: ask the person to save the file and attach it.
 
 ## False positives to ignore
 
