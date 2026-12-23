@@ -2,7 +2,7 @@
 
 Untap checks UK refunds and compensation from delayed trains, disrupted flights, TfL journey charges and parking notices. Public checks return the applicable rules, amount, deadline and claim guidance. Sign in to save claims, track progress and check saved train commutes for dates you request. You submit claims directly to the operator or airline. Untap never files a claim for you. It gives general information, not legal advice.
 
-Made for Claude. Your assistant uses Untap's checks and explains the answer. Version 1.4.5.
+Made for Claude. Your assistant uses Untap's checks and explains the answer. Version 1.5.0.
 
 ## Use it
 

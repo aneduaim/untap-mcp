@@ -4,6 +4,46 @@
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "changes": [
     {
+      "date": "2026-12-23",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "A journey in and out at the same station, charged at the maximum fare, is now shown as one to ask about. TfL’s refund page names it as a reason to apply and does not promise the money, so the amount is “up to”.",
+      "commit": "19bf16c"
+    },
+    {
+      "date": "2026-12-23",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "A journey that starts at “Unknown” in a TfL CSV file is now found as a missing tap in. We had read only the ones that end at “Unknown”, so a forgotten tap in charged at the maximum fare was left out.",
+      "commit": "9cca11e"
+    },
+    {
+      "date": "2026-12-23",
+      "datasets": [
+        "tfl-refund-rules"
+      ],
+      "summary": "Whether TfL pays for the cause of a delay now follows its own staff guide too. Fire alerts, burst water mains, vandalism, someone on the track or under a train, and Network Rail’s signals are refused. Engineering work that finishes late is paid.",
+      "commit": "7cdbaf4"
+    },
+    {
+      "date": "2026-12-23",
+      "datasets": [
+        "delay-repay-operators"
+      ],
+      "summary": "Lumo now shows as paying automatically. Once you have switched it on, by the day you travel, it sends the claim for LumoFixed and LumoFlex Advance tickets itself and does not ask you to confirm. We had listed it as asking you to confirm.",
+      "commit": "1260045"
+    },
+    {
+      "date": "2026-12-23",
+      "datasets": [
+        "airline-claim-routes"
+      ],
+      "summary": "Air Canada has closed the contact portal its claims went through. The link now opens its customer support page. Under “Was your flight delayed or cancelled?”, choose “check your eligibility and submit a claim”.",
+      "commit": "c872a57"
+    },
+    {
       "date": "2026-12-22",
       "datasets": [
         "tfl-refund-rules"

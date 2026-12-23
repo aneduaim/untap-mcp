@@ -98,19 +98,19 @@ Six years from the flight date in England, Wales and Northern Ireland, and five 
    - **The CAA's Passenger Advice and Complaints Team (PACT)**: for airlines in no ADR scheme. UK261 only, free, and its view does not bind the airline.
    - **Schlichtung Reise & Verkehr**: the German scheme some airlines (Lufthansa, Swiss, Austrian, Brussels Airlines) have joined.
    - **EU261 claims**: the national enforcement body of the country flown from.
-4. **Last resort:** the small claims court (Money Claim Online in England and Wales), within the six or five year limit. It carries a fee.
+4. **Last resort:** the small claims court (https://www.gov.uk/make-court-claim-for-money in England and Wales), within the six or five year limit. It carries a fee.
 
 Which airline is in which scheme changes; trust Untap's result, which follows the CAA's list (checked 30 September 2026).
 
 ## Claims firms compared with claiming direct
 
-Claiming direct is free and the airline pays the same fixed amount whoever asks. Claims firms keep a share. Published fees, as Untap's guides record them (checked July and August 2026):
+Claiming direct is free and the airline pays the same fixed amount whoever asks. Claims firms keep a share. Published fees, as Untap's guides record them (checked 22 December 2026):
 
 | Firm | Published fee |
 |---|---|
-| AirHelp | 35% including VAT, plus 15% if legal action is needed |
+| AirHelp | 35% including VAT, or 50% if legal action is needed |
 | Bott and Co | 42% plus VAT, about 50.4% |
-| Flightright | 20 to 30% plus VAT, plus 14% if lawyers are involved |
+| Flightright | 30% plus VAT, plus another 14% plus VAT if lawyers are involved |
 
 On £520 at 35% the person keeps £338. Only mention a firm if the person asks, or if the airline has already refused and the person will not escalate themselves. Never sign the person up without their explicit choice.
 

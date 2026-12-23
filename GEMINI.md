@@ -6,13 +6,15 @@ Untap checks eligibility against real records and the operators' published rules
 
 ## Tools
 
-The `untap` MCP server (`https://untap.money/api/mcp`) has 21 tools. These 8 need no sign-in:
+The `untap` MCP server (`https://untap.money/api/mcp`) has 23 tools. These 10 need no sign-in:
 
 - `find_money_owed`: Find money you may be owed
 - `check_train_delay`: Check a delayed train for Delay Repay
 - `check_flight_compensation`: Check a flight for UK261 or EU261 compensation
 - `check_trips`: Check several trains and flights at once
+- `find_late_trains`: Find late trains on a route
 - `check_tfl_journeys`: Check TfL journeys for overcharges
+- `find_tfl_delays`: Find delays on a TfL line
 - `get_delay_repay_rules`: Delay Repay rules for a train operator
 - `get_claim_instructions`: How to submit a train, flight or TfL claim
 - `scan_for_claims`: Scan emails for train, flight and TfL claims

@@ -28,7 +28,8 @@ Read this when a Transport for London charge looks too high: a maximum fare, a j
 | Service delay on London Overground or the Elizabeth line | One single fare, from 30 minutes late | 28 days | Yes, with `check_train_delay` |
 | Service delay on the Tube or DLR | One single fare, from 15 minutes late | 28 days | No |
 | Unused pay as you go credit or unused ticket | The balance | No fixed deadline | No |
-| Penalty fare after a failed revenue inspection | Not a refund; appeal it | 21 days to appeal | No |
+| Penalty fare (£100, or £50 if paid within 21 days) | Not a refund; appeal it | 21 days to appeal | No |
+| Revenue inspection charge (£16.30 on a contactless card) | Not a refund and no formal appeal. Dispute it on 0343 222 1234 if the history shows a touch in | None published | No |
 
 ## Incomplete journeys and the maximum fare
 
@@ -38,8 +39,8 @@ TfL lists four causes: not touching in or out on a yellow reader, using two diff
 
 - The journey history shows "Unknown" at one end, or a warning icon.
 - Without the real destination, Untap's figure is an upper limit equal to the whole charge. With `intended_destination` on the row, it estimates the refund from the usual fare to that station. Tell the person which one they are looking at.
-- TfL processes most of these automatically. Wait at least 48 hours after the journey before claiming.
-- The online form may take only three of these claims in a calendar month. TfL's staff guidance from May 2022 says so; its website does not. After three, the person calls 0343 222 1234.
+- TfL puts some of these right by itself. Wait at least 48 hours after the journey before claiming.
+- The online form limits these claims in a calendar month. TfL's Conditions of Carriage (24 September 2026) say three in one place and one in another. If the form stops the person, they call 0343 222 1234 within 6 weeks of the journey.
 - Going over the maximum journey time charges two maximum fares. When a severe delay was the reason, TfL normally refunds it by itself, up to three times a month.
 
 ## Two cards on one journey (card clash)
@@ -72,7 +73,7 @@ A service delay refund is one single fare for the delayed journey:
 - from 30 minutes late on London Overground and the Elizabeth line,
 - never for buses or trams.
 
-Exactly 15 or 30 minutes counts. Wait 48 hours, then claim within 28 days in the TfL account: https://tfl.gov.uk/how-to-pay/refunds/apply-for-service-delay-refund. The card or Oyster has to be added to that account. With a paper or QR code ticket or a National Rail smartcard, the person emails customerservices@tfl.gov.uk instead, with a picture of the ticket, their contact details and the journey. There is no refund when the delay was outside TfL's control: strikes, security alerts, extreme weather, planned service changes, engineering works and customer incidents. Travelcard holders get a pro-rated amount.
+Exactly 15 or 30 minutes counts. Wait 48 hours, then claim within 28 days in the TfL account: https://tfl.gov.uk/how-to-pay/refunds/apply-for-service-delay-refund. The card or Oyster has to be added to that account. With a paper or QR code ticket or a National Rail smartcard, the person emails customerservices@tfl.gov.uk instead, with a picture of the ticket, their contact details and the journey. There is no refund when the delay was outside TfL's control: strikes, security alerts, extreme weather, planned service changes, engineering works and customer incidents. With a Travelcard on Oyster, it is the pay as you go single fare for that journey. TfL sometimes pays these by itself, which is one reason to wait 48 hours.
 
 `check_train_delay` looks up London Overground trains and most Elizabeth line trains outside central London, and says what TfL owes. Untap does not check delays on the Tube or the DLR: say so and point to the form.
 
@@ -114,7 +115,7 @@ A card can take up to 30 minutes to work after it is cleared. Every code: https:
 ## What Untap does not cover
 
 - Service delays, bus delays and unused credit.
-- Penalty fares and revenue inspection charges (a solid dot in the history): these are appeals, not refunds.
+- Penalty fares, which are appealed, and revenue inspection charges (a solid dot in the history), which are disputed by phone. Neither is a refund.
 - National Rail paper tickets in London: use Delay Repay (see the trains reference).
 - Exact maximum fare amounts: TfL does not publish them, so Untap reads the charge from the history.
 

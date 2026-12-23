@@ -2,7 +2,7 @@
 name: uk-travel-claims
 description: "Checks whether money is owed for a UK train delay, a late or cancelled flight, or a TfL overcharge, then helps claim it. Use for Delay Repay, UK261, train refunds, flight compensation."
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   publisher: "Untap (untap.money)"
   source: "https://untap.money/skills"
 ---
@@ -25,7 +25,9 @@ The tools come from Untap's MCP server, `https://untap.money/api/mcp` (Streamabl
 | `check_train_delay` | Stations, date and rough departure time. Finds the real train in National Rail records, returns the delay, the amount and a claim pack. About the last six months, direct trains only |
 | `check_flight_compensation` | Flight number and date. Applies UK261 or EU261, returns the amount, the airline's claim route, the dispute body and a claim pack |
 | `check_trips` | Two or more trains or flights at once, up to 10 per call: both directions of a return, a month of commuting, a list from an inbox. One short result per trip |
+| `find_late_trains` | Two stations, and a usual departure time if there is one. Every late train that way in the last 28 days that still pays, for someone who takes the same train often or does not know which day it was. Main routes only |
 | `check_tfl_journeys` | TfL journey rows or the CSV text from a TfL account. Finds incomplete journeys and missed Hopper fares |
+| `find_tfl_delays` | A Tube, DLR, Overground or Elizabeth line, and the day if they know it. What TfL reported on it in the last 28 days and whether it pays for that cause |
 | `get_delay_repay_rules` | One train operator's thresholds, tiers, deadline and claim form |
 | `get_claim_instructions` | Claim type plus company. Step by step submission, form fields and where each value comes from, evidence, deadline, who may submit, what happens next, escalation |
 | `scan_for_claims` | Emails (from, subject, date, body_text). Returns candidate claims with prefilled arguments for the check tools |
@@ -48,6 +50,8 @@ Call the specific check when you know the journey, `find_money_owed` when you do
 
 - Ask for missing facts. Never invent a date, time, fare, flight number, booking reference or delay.
 - Train results with several candidate trains: ask which one the person took, then call again with that `service_id`.
+- Same train most days, or the date is forgotten: call `find_late_trains`, once for each direction, and ask which of those trains the person was on. Only those are claims. `not_covered` means the route is not on the list, so check days one at a time.
+- Held up on the Tube, DLR, Overground or Elizabeth line: call `find_tfl_delays` with the line and the day, then ask how long they were held up. The record shows the line and not the person.
 - Several journeys: send them together in `check_trips`, one entry per direction. Send the trips in `retry_trips` again after `retry_after_seconds`. Then run the single check on each trip the person wants to claim, for its claim pack. Do not add the amounts together: two trains on one return ticket share its price.
 - For a return ticket, the price is the whole return fare.
 - Read the result's caveats aloud to the person: assumptions, upper bounds (TfL), extraordinary circumstances (flights), records that do not cover the case.

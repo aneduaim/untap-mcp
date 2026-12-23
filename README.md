@@ -10,7 +10,7 @@ Every package here is a thin wrapper around the same hosted MCP server, plus Unt
 https://untap.money/api/mcp
 ```
 
-Tools live on the server, so they update in every assistant without a new package. Version 1.4.5.
+Tools live on the server, so they update in every assistant without a new package. Version 1.5.0.
 
 ## Install
 
@@ -64,7 +64,9 @@ These files are generated from one source in Untap's main repository. Please ope
 | `check_train_delay` | Check a delayed train for Delay Repay | No |
 | `check_flight_compensation` | Check a flight for UK261 or EU261 compensation | No |
 | `check_trips` | Check several trains and flights at once | No |
+| `find_late_trains` | Find late trains on a route | No |
 | `check_tfl_journeys` | Check TfL journeys for overcharges | No |
+| `find_tfl_delays` | Find delays on a TfL line | No |
 | `get_delay_repay_rules` | Delay Repay rules for a train operator | No |
 | `get_claim_instructions` | How to submit a train, flight or TfL claim | No |
 | `scan_for_claims` | Scan emails for train, flight and TfL claims | No |
@@ -82,7 +84,7 @@ These files are generated from one source in Untap's main repository. Please ope
 | `list_savings` | List the person’s refund opportunities | Yes |
 | `delete_my_data` | Delete all my Untap data | Yes |
 
-This table was generated from the server's source for version 1.4.5. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 8 of 21 tools work without signing in.
+This table was generated from the server's source for version 1.5.0. The live list is always the server's own `tools/list` at `https://untap.money/api/mcp`. 10 of 23 tools work without signing in.
 
 ## Skills
 

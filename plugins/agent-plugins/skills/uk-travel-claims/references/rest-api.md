@@ -55,6 +55,16 @@ POST to `https://untap.money/api/agent/v1/check_trips`:
 
 Up to 10 trips per call, each with its own short result. When `retry_trips` is not empty, send those trips again after `retry_after_seconds`.
 
+## Late trains on a usual route
+
+POST to `https://untap.money/api/agent/v1/find_late_trains`:
+
+```json
+{"from":"Reading","to":"London Paddington","departure_time":"08:14"}
+```
+
+One direction, the last 28 days, main routes only. Leave out `departure_time` for every late train that way. Each train comes with a `check_url` that opens its claim filled in.
+
 ## Check TfL journeys
 
 With the CSV from the person's TfL account, POST to `https://untap.money/api/agent/v1/check_tfl_journeys` with `{"csv_text":"<the CSV file's text>"}`, or `{"journeys":[...]}` with one object per row (date, start_time, end_time, mode, from_location, to_location, bus_route, fare_pence, is_incomplete).

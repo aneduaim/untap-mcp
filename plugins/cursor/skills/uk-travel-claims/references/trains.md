@@ -32,7 +32,7 @@ Untap's table, from the same code that runs the checks (operators' own pages, ch
 |---|---|---|---|---|
 | Avanti West Coast | 15 min | Yes | Detected, you confirm | https://delayrepay.avantiwestcoast.co.uk/ |
 | c2c | 15 min | Yes | Paid automatically | https://c2c-online.co.uk/help-feedback/delay-repay/ |
-| Caledonian Sleeper | 30 min | Yes | Detected, you confirm | https://sleeper.scot/delay-repay-form/ |
+| Caledonian Sleeper | 30 min | Yes | Detected, you confirm | https://www.sleeper.scot/help-support/after-your-trip/ |
 | Chiltern Railways | 15 min | Yes | Check when you claim | https://delayrepay.chilternrailways.co.uk/ |
 | CrossCountry | 30 min | Yes | Manual claim only | https://delayrepay.crosscountrytrains.co.uk/ |
 | East Midlands Railway | 15 min | Yes | Manual claim only | https://delayrepay.eastmidlandsrailway.co.uk/ |
@@ -79,7 +79,7 @@ Exceptions in Untap's table:
 
 - **Lumo and Hull Trains** have no 120 minute tier. From 60 minutes they pay half the return, however long the delay.
 - **West Midlands Railway and London Northwestern Railway** are unverified; the national tier is applied.
-- **Govia Thameslink operators** (Thameslink, Southern, Great Northern, Gatwick Express) allow one 120 minute claim per day, and one per open return.
+- **Thameslink, Southern, Great Northern and Gatwick Express** allow one 120 minute claim per day, and one per open return.
 - **LNER:** two Advance Singles bought as a round trip do not count as a return.
 - **Northern:** a season ticket at 120 minutes or more pays one journey, not two.
 
@@ -105,7 +105,7 @@ A retailer (Trainline, a split-ticket app, a travel agent) sells the ticket; the
 
 ## Who may submit (GTR's passenger rule)
 
-Thameslink's Delay Repay page says claims must be made by the person who experienced the delay, and that third-party claims are accepted only in mitigating circumstances, such as travelling with children. Thameslink, Southern, Great Northern and Gatwick Express share one claims system (Govia Thameslink Railway). It also warns that it may prosecute fraudulent claims, and that duplicate claims for one journey are declined.
+Thameslink's Delay Repay page says claims must be made by the person who experienced the delay, and that third-party claims are accepted only in mitigating circumstances, such as travelling with children. Thameslink, Southern, Great Northern and Gatwick Express share one claims system. It also warns that it may prosecute fraudulent claims, and that duplicate claims for one journey are declined.
 
 So, for every operator:
 
@@ -129,6 +129,7 @@ Giving a season ticket back is a separate refund process (the price paid, minus 
 | Elizabeth line, London Overground | One single fare from 30 minutes | TfL account (see the TfL reference) |
 | Heathrow Express | 25% from 30 minutes, 50% from 60 | https://www.heathrowexpress.com/contact-us |
 | Grand Central | 50% from 60 minutes, 75% from 120, 100% from 180 | https://compensation.grandcentralrail.com/user/login |
+| Merseyrail | All of a single, or 50% of a return, from 30 minutes. 20% of a weekly ticket, once | https://www.merseyrail.org/help-support/refunds-and-compensation/delay-compensation-for-single-and-return-tickets/ |
 
 A cancelled train on these is paid by how late the person arrived, not as a cancellation. National Rail's records leave out the Elizabeth line at Paddington, Liverpool Street and most stations between them.
 
@@ -153,7 +154,7 @@ Never suggest a claims company for Delay Repay: the amounts are small, the form 
 
 - Trains older than about six months (records run roughly the last six months, and each day appears the next day).
 - Journeys with a change, in `check_train_delay`. Send the trains together to `check_trips`.
-- Merseyrail and Eurostar amounts. Send the person to the company's own form.
+- Eurostar amounts. Send the person to the company's own form.
 - Season-ticket amounts, Room Supplement refunds on the Caledonian Sleeper, and c2c's automatic 2 to 14 minute payments.
 
 ## Sources

@@ -2,16 +2,16 @@
   "name": "Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes",
   "description": "Every rule Untap applies to UK train delay, flight delay and Transport for London refund claims, one record per rule: Delay Repay thresholds, payout tiers and claim forms for each train operator, where to claim from each airline and its dispute scheme, TfL refund windows and thresholds, and the UK261 and EU261 compensation bands, ombudsmen and time limits. Each record names its sources, the date each was last checked and a version that changes when the rule does.",
   "url": "https://untap.money/open-data/rules",
-  "version": "2026-12-22.b560bfb9",
+  "version": "2026-12-23.76eb0286",
   "date_published": "2026-10-05",
-  "last_changed": "2026-12-22",
+  "last_changed": "2026-12-23",
   "licence": {
     "name": "Creative Commons Attribution 4.0 International",
     "short": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "Untap",
-  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-12-22.b560bfb9. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
+  "citation": "Untap (2026). Untap UK claims rules: Delay Repay, UK261 and EU261, TfL refunds and dispute schemes. Version 2026-12-23.76eb0286. Licensed under CC BY 4.0. https://untap.money/open-data/rules",
   "publisher": {
     "name": "Untap",
     "url": "https://untap.money",
@@ -115,7 +115,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Advance tickets bought directly from Avanti, opt-in",
+        "automatic_scope": "Advance tickets bought directly from Avanti, once you have switched it on",
         "rules_note": "Table row: 120 or more, 100% on single, return and season",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -138,7 +138,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/avanti-west-coast",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "043b7fd7fd88",
+      "version": "93f950f81cb8",
       "page_url": "https://untap.money/open-data/rules#rail_operator-VT"
     },
     {
@@ -188,7 +188,7 @@
         "season_tickets": null,
         "claim_deadline_days": 28,
         "automatic_compensation": "automatic",
-        "automatic_scope": "c2c Smartcard only",
+        "automatic_scope": "Tickets held on a c2c Smartcard",
         "rules_note": "120+ pays 100% of the cost of your return journey. The automatic Smartcard scheme also pays 3p a minute for 2 to 14 minutes, not modelled",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -211,7 +211,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/c2c",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "e1cb460b2381",
+      "version": "0a0cc3957d15",
       "page_url": "https://untap.money/open-data/rules#rail_operator-CC"
     },
     {
@@ -438,7 +438,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Key smartcard only",
+        "automatic_scope": "Any ticket held on a Key smartcard, keyGo included, once you have switched on Auto Delay Repay",
         "rules_note": "One 120-minute claim per day, and one per open return",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -461,7 +461,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/gatwick-express",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "960e37038e19",
+      "version": "45fd46616934",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GX"
     },
     {
@@ -523,7 +523,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Key smartcard only, but all ticket types held on it",
+        "automatic_scope": "Any ticket held on a Key smartcard, keyGo included, once you have switched on Auto Delay Repay",
         "rules_note": "One 120-minute claim per day, and one per open return",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -546,7 +546,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/great-northern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "84612a2d9112",
+      "version": "7c4c5f055515",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GN"
     },
     {
@@ -606,7 +606,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Advance tickets bought on GWR.com, GWR smartcard seasons, and Touch pay-as-you-go around Bristol",
+        "automatic_scope": "Advance tickets bought on GWR.com, season tickets bought there and held on a GWR smartcard, and pay as you go on a GWR Touch smartcard in Cornwall or the Bristol area",
         "rules_note": "Top row is worded \"Over 120 minutes\" after a 60 to 119 row, so exactly 120 is treated as the top tier",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -629,7 +629,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/great-western-railway",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "66c989c828d7",
+      "version": "6cfc1dc441d0",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GW"
     },
     {
@@ -752,7 +752,7 @@
         "season_tickets": null,
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Advance tickets bought directly from Northern",
+        "automatic_scope": "Advance tickets for one booked train, bought on the Northern website or app",
         "rules_note": "Top row is worded \"Over 120 Minutes\"; exactly 120 treated as the top tier. Season tickets at 120+ pay one journey, not two",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -775,7 +775,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/northern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "96760e896eb9",
+      "version": "a7ef0c903ce9",
       "page_url": "https://untap.money/open-data/rules#rail_operator-NT"
     },
     {
@@ -835,7 +835,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Touch Smartcard and Advance tickets bought on the SWR site",
+        "automatic_scope": "Season tickets bought on the SWR website and loaded onto a Touch Smartcard, and Advance tickets bought on the SWR website, once you have signed up",
         "rules_note": null,
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -858,7 +858,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/south-western-railway",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "5d05fc25dd0c",
+      "version": "aacb2d35df37",
       "page_url": "https://untap.money/open-data/rules#rail_operator-SW"
     },
     {
@@ -919,7 +919,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Key smartcard, eTickets and Advance tickets bought direct",
+        "automatic_scope": "Tickets on a Key smartcard, and e-tickets, sTickets and Advance tickets bought on the Southeastern website or app, once you have switched on One Click Delay Repay",
         "rules_note": null,
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -942,7 +942,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/southeastern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "331040699efe",
+      "version": "937b699659e2",
       "page_url": "https://untap.money/open-data/rules#rail_operator-SE"
     },
     {
@@ -1004,7 +1004,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Key smartcard only, but all ticket types held on it",
+        "automatic_scope": "Any ticket held on a Key smartcard, keyGo included, once you have switched on Auto Delay Repay",
         "rules_note": "One 120-minute claim per day, and one per open return",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -1027,7 +1027,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/southern",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "dd8baa103177",
+      "version": "6084b2a6ddb5",
       "page_url": "https://untap.money/open-data/rules#rail_operator-SN"
     },
     {
@@ -1089,7 +1089,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Key smartcard only, but all ticket types held on it",
+        "automatic_scope": "Any ticket held on a Key smartcard, keyGo included, once you have switched on Auto Delay Repay",
         "rules_note": "One 120-minute claim per day, and one per open return",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -1112,7 +1112,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/thameslink",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "eba2f3025e04",
+      "version": "dbabf40cf917",
       "page_url": "https://untap.money/open-data/rules#rail_operator-TL"
     },
     {
@@ -1172,7 +1172,7 @@
         },
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Advance tickets bought directly from TransPennine",
+        "automatic_scope": "Advance tickets bought on the TransPennine Express website or app",
         "rules_note": "Return at 120+: both portions, not just one way",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -1195,7 +1195,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/transpennine-express",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "b9deee35b722",
+      "version": "df8f91b1b318",
       "page_url": "https://untap.money/open-data/rules#rail_operator-TP"
     },
     {
@@ -1530,7 +1530,7 @@
         "season_tickets": null,
         "claim_deadline_days": 28,
         "automatic_compensation": "one-click",
-        "automatic_scope": "Advance tickets bought directly from LNER",
+        "automatic_scope": "Advance tickets bought on the LNER website or app, once you have switched on One-click Delay Repay",
         "rules_note": "Also the April 2026 Passenger's Charter. Two Advance Singles bought as a round trip do not count as a return",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -1553,7 +1553,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/lner",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "997a4ea29122",
+      "version": "c5664f92243f",
       "page_url": "https://untap.money/open-data/rules#rail_operator-GR"
     },
     {
@@ -1665,8 +1665,8 @@
           "note": "Divisor table: weekly 20 and 10, monthly 80 and 40, quarterly 240 and 120, annual 928 and 464, for 30 to 59 and above 60 minutes. No higher tier"
         },
         "claim_deadline_days": 28,
-        "automatic_compensation": "one-click",
-        "automatic_scope": "LumoFixed and LumoFlex Advance tickets bought on the Lumo website or app, with prior opt-in",
+        "automatic_compensation": "automatic",
+        "automatic_scope": "LumoFixed and LumoFlex Advance tickets bought on the Lumo website or app, once you have switched it on",
         "rules_note": "No 120-minute tier: 60+ pays 50% of a return. The customer charter (https://www.lumo.co.uk/help/customer-charter) agrees",
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
@@ -1689,7 +1689,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/lumo",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "e5256e0211e5",
+      "version": "536588c7f3bf",
       "page_url": "https://untap.money/open-data/rules#rail_operator-LD"
     },
     {
@@ -1807,7 +1807,7 @@
         "escalation": "Rail Ombudsman",
         "escalation_url": "https://www.railombudsman.org"
       },
-      "claim_url": "https://sleeper.scot/delay-repay-form/",
+      "claim_url": "https://www.sleeper.scot/help-support/after-your-trip/",
       "sources": [
         {
           "name": "Caledonian Sleeper: Delay Repay rules",
@@ -1825,7 +1825,7 @@
       "guide_url": "https://untap.money/guides/train-delay-repay/caledonian-sleeper",
       "verification": "live",
       "last_checked": "2026-09-30",
-      "version": "b4c768db0bb9",
+      "version": "41443c5b412b",
       "page_url": "https://untap.money/open-data/rules#rail_operator-CS"
     },
     {
@@ -3517,7 +3517,7 @@
         "response_time": null,
         "form_fields": []
       },
-      "claim_url": "https://accc-prod.microsoftcrmportals.com/en-CA/air-canada-contact-us/",
+      "claim_url": "https://www.aircanada.com/ca/en/aco/home/fly/customer-support.html",
       "sources": [
         {
           "name": "Air Canada: UK long delay and flight cancellation notice",
@@ -3541,7 +3541,7 @@
       "guide_url": "https://untap.money/guides/flight-compensation-uk261",
       "verification": "live",
       "last_checked": "2026-10-04",
-      "version": "5643dee3981c",
+      "version": "b2d445659070",
       "page_url": "https://untap.money/open-data/rules#airline-AC"
     },
     {
@@ -3614,7 +3614,7 @@
       "values": {
         "value": 48,
         "unit": "hours",
-        "stated_on": "https://untap.money/guides/tfl-refund-tools"
+        "stated_on": "https://untap.money/guides/tfl-refunds/incomplete-journey"
       },
       "claim_url": "https://tfl.gov.uk/fares/refunds/apply-for-incomplete-journey-refund",
       "sources": [
@@ -3628,7 +3628,7 @@
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
       "last_checked": "2026-10-05",
-      "version": "0cc6a914dd38",
+      "version": "97641176e53a",
       "page_url": "https://untap.money/open-data/rules#tfl-incomplete-journey-wait"
     },
     {
@@ -3917,7 +3917,7 @@
       "values": {
         "value": null,
         "unit": null,
-        "stated_on": "https://untap.money/guides/tfl-refund-tools"
+        "stated_on": "https://untap.money/guides/tfl-refunds/service-delay"
       },
       "claim_url": "https://tfl.gov.uk/fares/refunds/apply-for-a-service-delay-refund",
       "sources": [
@@ -3931,7 +3931,7 @@
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
       "last_checked": "2026-12-22",
-      "version": "8a6ba6bdefbd",
+      "version": "bbe38142fcb7",
       "page_url": "https://untap.money/open-data/rules#tfl-service-delay-bus-tram"
     },
     {
@@ -4025,7 +4025,7 @@
       "values": {
         "value": 10,
         "unit": "GBP",
-        "stated_on": "https://untap.money/guides/tfl-refund-tools"
+        "stated_on": "https://untap.money/guides/tfl-refunds/oyster-card-refund"
       },
       "claim_url": "https://tfl.gov.uk/fares/refunds/apply-for-unused-credit-or-ticket-refund",
       "sources": [
@@ -4039,7 +4039,7 @@
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "live",
       "last_checked": "2026-10-05",
-      "version": "899285341181",
+      "version": "81df6590887f",
       "page_url": "https://untap.money/open-data/rules#tfl-unused-credit"
     },
     {
@@ -4052,13 +4052,13 @@
       "values": {
         "value": 21,
         "unit": "days",
-        "stated_on": "https://untap.money/guides/tfl-refunds/failed-revenue-inspection"
+        "stated_on": "https://untap.money/guides/tfl-refunds/penalty-fares"
       },
       "claim_url": null,
       "sources": [
         {
           "name": "Untap guide that states the rule",
-          "url": "https://untap.money/guides/tfl-refunds/failed-revenue-inspection",
+          "url": "https://untap.money/guides/tfl-refunds/penalty-fares",
           "via": "untap_guide",
           "checked": "2026-09-30"
         }
@@ -4066,7 +4066,7 @@
       "guide_url": "https://untap.money/guides/tfl-refunds",
       "verification": "untap_guide",
       "last_checked": "2026-09-30",
-      "version": "447c61027fd1",
+      "version": "cfb8c1c5ad6c",
       "page_url": "https://untap.money/open-data/rules#tfl-penalty-fare-appeal"
     },
     {
